@@ -1,6 +1,6 @@
 name: HACS integration CI/CD
 
-# The one validation pipeline shared by the Home Assistant custom integrations (studylife-hacs,
+# The one validation pipeline shared by the Home Assistant custom integrations (studyatrium-hacs,
 # Lagersystem-hacs, gitlab-monitor-hacs): HACS + hassfest validation, ruff, pytest with a
 # coverage badge and an Atheris fuzz pass. Callers pass the component name and the fuzz harness.
 # Releases are not part of this workflow: they go through the lktec-bot release module.
